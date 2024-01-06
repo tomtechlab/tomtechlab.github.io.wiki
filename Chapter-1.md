@@ -66,5 +66,3 @@ else {
     Write-Host ".\template.ps1 -ec2id <instanceid> -command register -- to register instance in tg"
     Write-Host ".\template.ps1 -ec2id <instanceid> -command deregister  -- to deregister instance in tg"
 }`
-
-Amd what this will look like?
