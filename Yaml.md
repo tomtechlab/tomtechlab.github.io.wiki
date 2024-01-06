@@ -13,4 +13,5 @@
       win_package: 
         path: C:\ansible_examples\httpd-2.2.25-win32-x86-no_ssl.msi
         state: present
+...
 ```
