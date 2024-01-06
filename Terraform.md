@@ -1,3 +1,4 @@
+```hcl
 terraform {
   required_version = "= 1.6.6"
   required_providers {
@@ -18,3 +19,4 @@ provider "aws" {
   shared_credentials_files = [var.shared_credentials_files]
   //profile                 = "default"
 }
+```
