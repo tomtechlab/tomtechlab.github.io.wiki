@@ -24,7 +24,7 @@ Set-DefaultAWSRegion $region
 $port = "80"
 
 #tg arns
-$arn80 = "arn:aws:elasticloadbalancing:eu-central-1:651629222199:targetgroup/test123/f3f807963789f1e4"
+$arn80 = "arn:aws:elasticloadbalancing:eu-central-1:1651629222199:targetgroup/test123/f3f807963789f1e4"
 
 #targetgroup-80
 $TargetGroupArn = $arn80
